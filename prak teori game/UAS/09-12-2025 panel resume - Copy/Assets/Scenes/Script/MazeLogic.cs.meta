@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 994e65b8219e6004ead83b86a9db8fc2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Enemy: {instanceID: 0}
+  - surface: {instanceID: 0}
+  - Character: {instanceID: 0}
+  - Coin: {instanceID: 0}
+  - Penjaga: {instanceID: 0}
+  - Gate: {instanceID: 0}
+  - notificationPanel: {fileID: 1659006521947116834, guid: c9cd2bca2e8604442a0bdf06fce20711, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

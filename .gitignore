@@ -1,0 +1,12 @@
+*.mp4
+*.mkv
+*.tgz
+*.rar
+*.zip
+.vs/
+node_modules/
+.gradle/
+Library/
+Temp/
+build/
+classes/

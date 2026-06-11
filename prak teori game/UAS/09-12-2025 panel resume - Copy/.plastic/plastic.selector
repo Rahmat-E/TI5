@@ -1,0 +1,4 @@
+repository "20-11-2025  gate fix & canvas/20-11-2025  gate fix & canvas@18968291284860@cloud"
+  path "/"
+    br "/main"
+    co "/main"
